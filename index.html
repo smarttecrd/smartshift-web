@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="es-DO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SmartShift · Control de asistencia y horas extras para empresas de República Dominicana</title>
+  <meta name="description" content="Tus empleados ponchan con rostro, huella o tarjeta y SmartShift calcula tardanzas, ausencias y horas extras según el Código de Trabajo. Reloj de ponche + sistema web, instalado por TSI Dominicana.">
+<link rel="icon" href="favicon.ico?v=e1914a74" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png?v=939a685b">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png?v=06d2c738">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=4e1e0029">
+<link rel="manifest" href="manifest.webmanifest?v=2ee68bd1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://smartshiftapp.net/">
+<link rel="alternate" hreflang="es-DO" href="https://smartshiftapp.net/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SmartShift">
+<meta property="og:locale" content="es_DO">
+<meta property="og:url" content="https://smartshiftapp.net/">
+<meta property="og:title" content="SmartShift · Tus empleados ponchan. Tú sabes qué pagar.">
+<meta property="og:description" content="Reloj de ponche con rostro, huella o tarjeta y un sistema web que calcula tardanzas, ausencias y horas extras según el Código de Trabajo dominicano.">
+<meta property="og:image" content="https://smartshiftapp.net/assets/og-image.jpg">
+<meta property="og:image:secure_url" content="https://smartshiftapp.net/assets/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SmartShift: tus empleados ponchan, tú sabes qué pagar. Control de asistencia y horas extras para República Dominicana.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SmartShift · Tus empleados ponchan. Tú sabes qué pagar.">
+<meta name="twitter:description" content="Reloj de ponche con rostro, huella o tarjeta y un sistema web que calcula tardanzas, ausencias y horas extras según el Código de Trabajo dominicano.">
+<meta name="twitter:image" content="https://smartshiftapp.net/assets/og-image.jpg">
+<meta name="theme-color" content="#171c22">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap">
+  <link rel="stylesheet" href="style.css?v=d064036a">
+<script>
+(function(){
+  window.dataLayer=window.dataLayer||[];
+  window.gtag=function(){dataLayer.push(arguments)};
+  // Analytics solo cuenta visitas del sitio publicado (no pruebas locales). GA_ID se pone cuando exista la propiedad.
+  var GA_ID='';
+  var live=/(^|\.)smartshiftapp\.net$/.test(location.hostname) && location.search.indexOf('noanim')<0 && GA_ID;
+  window.track=function(n,p){ if(live) gtag('event',n,p||{}); };
+  if(!live) return;
+  var s=document.createElement('script'); s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID; document.head.appendChild(s);
+  gtag('js',new Date()); gtag('config',GA_ID);
+})();
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://smartshiftapp.net/#org",
+   "name": "SmartShift",
+   "url": "https://smartshiftapp.net/",
+   "logo": "https://smartshiftapp.net/assets/icon-512.png",
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "sales",
+    "telephone": "+1-809-595-9437",
+    "email": "ventas@smartshiftapp.net",
+    "areaServed": "DO",
+    "availableLanguage": "es"
+   },
+   "parentOrganization": {
+    "@type": "Organization",
+    "name": "TSI Dominicana",
+    "url": "https://tsi.com.do"
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://smartshiftapp.net/#website",
+   "url": "https://smartshiftapp.net/",
+   "name": "SmartShift",
+   "inLanguage": "es-DO",
+   "publisher": { "@id": "https://smartshiftapp.net/#org" }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://smartshiftapp.net/#app",
+   "name": "SmartShift",
+   "applicationCategory": "BusinessApplication",
+   "operatingSystem": "Web",
+   "inLanguage": "es-DO",
+   "description": "Control de asistencia para empresas de República Dominicana: reloj de ponche con rostro, huella o tarjeta y sistema web que calcula tardanzas, ausencias y horas extras según el Código de Trabajo.",
+   "url": "https://smartshiftapp.net/",
+   "image": "https://smartshiftapp.net/assets/og-image.jpg",
+   "publisher": { "@id": "https://smartshiftapp.net/#org" }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://smartshiftapp.net/#faq",
+   "inLanguage": "es-DO",
+   "mainEntity": [
+    {"@type":"Question","name":"¿Qué necesito para empezar?","acceptedAnswer":{"@type":"Answer","text":"Un reloj de ponche compatible (te lo vendemos e instalamos) e internet en el local. Nosotros cargamos tus empleados, sucursales y turnos, y tú entras al sistema desde cualquier navegador."}},
+    {"@type":"Question","name":"¿Puedo ver quién llegó tarde hoy?","acceptedAnswer":{"@type":"Answer","text":"Sí. SmartShift compara cada ponche con el turno del empleado y marca las tardanzas, las ausencias y las salidas antes de tiempo, con el descuento calculado en horas y en pesos."}},
+    {"@type":"Question","name":"¿Cómo calcula las horas extras?","acceptedAnswer":{"@type":"Answer","text":"A partir de los ponches, el turno y el salario de cada empleado. Separa las horas diurnas, nocturnas, extras y dobles (feriados) con base en el Código de Trabajo de la República Dominicana (Ley 16-92). Las reglas de tu jornada se revisan contigo en la puesta en marcha."}},
+    {"@type":"Question","name":"¿Sirve si tengo varias sucursales?","acceptedAnswer":{"@type":"Answer","text":"Sí. Cada sucursal tiene su reloj y su personal, y tú lo ves todo en un solo lugar. A cada encargado le puedes dar acceso solo a su sucursal."}},
+    {"@type":"Question","name":"¿Tengo que cambiar mi sistema de nómina?","acceptedAnswer":{"@type":"Answer","text":"No. SmartShift calcula las horas y los montos y te entrega el resultado en reportes para que los lleves a tu nómina. En la implementación acordamos el formato que necesita tu sistema."}},
+    {"@type":"Question","name":"¿Qué pasa con las vacaciones, licencias y permisos?","acceptedAnswer":{"@type":"Answer","text":"Se registran como novedades, con el documento de respaldo si lo hay, y el sistema no los cuenta como ausencias. También puedes registrar cambios de turno, días libres y feriados."}},
+    {"@type":"Question","name":"¿Mis empleados pueden ponchar con la cara?","acceptedAnswer":{"@type":"Answer","text":"Sí, con un reloj de reconocimiento facial. También hay relojes de huella, de tarjeta y con PIN. Te recomendamos el más conveniente según tu empresa."}},
+    {"@type":"Question","name":"¿Cuánto cuesta?","acceptedAnswer":{"@type":"Answer","text":"Depende de la cantidad de empleados, sucursales y relojes. Escríbenos y te preparamos una propuesta con el equipo, la instalación y el servicio."}}
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="nav" id="top">
+    <div class="wrap nav__in">
+      <a class="brand" href="#top" aria-label="SmartShift, inicio"><img src="assets/icon.png?v=13efcb9e" alt="" width="40" height="40"><span><b>Smart</b>Shift</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" hidden><span>Menú</span><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#menu"></use></svg></button>
+      <nav class="nav__links" id="menu" aria-label="Navegación principal">
+        <a href="#ponches">Ponches</a><a href="#descuentos">Descuentos</a><a href="#horas-extras">Horas extras</a><a href="#funciones">Más funciones</a><a href="#asi-se-ve">Así se ve</a><a href="#equipos">Relojes</a><a href="#preguntas">Preguntas</a>
+        <div class="nav-cta">
+          <a class="nav-icon nav-icon--ws" href="https://wa.me/18095959437?text=Hola%2C%20quiero%20informaci%C3%B3n%20de%20SmartShift" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp" title="Escribir por WhatsApp"><svg class="icon" aria-hidden="true" focusable="false" style="width:20px;height:20px"><use href="assets/icons.svg?v=94b2e30a#whatsapp"></use></svg><span class="nav-icon__txt">WhatsApp</span></a>
+          <a class="nav-icon nav-icon--mail" href="mailto:ventas@smartshiftapp.net?subject=SmartShift" aria-label="Escribir por correo" title="Escribir por correo"><svg class="icon" aria-hidden="true" focusable="false" style="width:20px;height:20px"><use href="assets/icons.svg?v=94b2e30a#mail"></use></svg><span class="nav-icon__txt">Correo</span></a>
+          <a class="btn btn--small" href="#contacto">Quiero una demo</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <main id="contenido" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero__in">
+        <div class="hero__text">
+          <p class="eyebrow eyebrow--light">Control de asistencia para empresas dominicanas</p>
+          <h1 id="hero-title">Tus empleados ponchan.<br><span>Tú sabes qué pagar.</span></h1>
+          <p class="hero__lead">Un reloj de ponche en la puerta y un sistema en tu computadora que te dice quién llegó tarde, quién faltó y cuántas horas extras hizo cada quien. Sin cuaderno, sin Excel y sin discusiones en la quincena.</p>
+          <ul class="hero__support">
+            <li><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#check"></use></svg> Ponche con rostro, huella o tarjeta</li>
+            <li><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#check"></use></svg> Tardanzas y ausencias descontadas</li>
+            <li><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#check"></use></svg> Horas extras según el Código de Trabajo</li>
+          </ul>
+          <div class="actions">
+            <a class="btn" href="#contacto">Quiero una demo <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#arrow"></use></svg></a>
+            <a class="btn btn--ghost" href="https://wa.me/18095959437?text=Hola%2C%20quiero%20informaci%C3%B3n%20de%20SmartShift" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#whatsapp"></use></svg> Escríbenos por WhatsApp</a>
+          </div>
+          <div class="hero__origin"><span class="origin-mark" aria-hidden="true"></span> Hecho para las empresas de República Dominicana</div>
+        </div>
+        <figure class="hero__visual">
+          <div class="browser"><div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span class="browser__url">tuempresa.smartshiftapp.net/balance</span></div><img src="assets/app/balances.webp?v=35f078fb" alt="Pantalla de balances de SmartShift: por cada empleado y día, horas diurnas, nocturnas, extras, dobles, descuentos y el monto en pesos" width="1484" height="812" fetchpriority="high"></div>
+          <div class="hero-badge"><span class="hero-badge__icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#money"></use></svg></span><div><b>Horas y pesos, por empleado y por día.</b><span>Listo antes de la nómina.</span></div></div>
+          <figcaption>Pantalla real de SmartShift, con datos de demostración.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <div class="assurance">
+      <div class="wrap assurance__in">
+        <span><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#wrench"></use></svg> Te instalamos el reloj</span>
+        <span><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#users"></use></svg> Cargamos tu personal y tus turnos</span>
+        <span><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#report"></use></svg> Tú solo revisas y pagas</span>
+        <span><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#handshake"></use></svg> Soporte local de TSI Dominicana</span>
+      </div>
+    </div>
+
+    <section class="section" id="ponches" aria-labelledby="ponches-title">
+      <div class="wrap">
+        <div class="step">
+          <div class="step__text">
+            <p class="eyebrow"><span class="step-num" aria-hidden="true">1</span> Primero: que ponchen</p>
+            <h2 id="ponches-title">Se acabó el “yo llegué a las ocho”.</h2>
+            <p>El empleado pone la cara, el dedo o la tarjeta en el reloj y queda registrado al segundo. Nadie poncha por otro y nadie tiene que firmar un cuaderno.</p>
+            <ul class="checks">
+              <li><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#check"></use></svg><span><b>La hora exacta de entrada y salida</b>, de cada empleado, en cada sucursal.</span></li>
+              <li><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#check"></use></svg><span><b>Lo ves al momento</b> desde tu computadora o celular, estés donde estés.</span></li>
+              <li><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#check"></use></svg><span><b>Si el reloj se queda sin internet</b>, guarda los ponches y los envía cuando vuelve la conexión.</span></li>
+            </ul>
+            <p class="note">Trabajamos con relojes Hikvision y Anviz. Te lo vendemos, te lo instalamos y lo dejamos conectado.</p>
+          </div>
+          <figure>
+            <div class="photo photo--tall"><img src="assets/hikvision-fingerprint.jpg?v=dc1e9cc6" alt="Empleado poniendo el dedo en un reloj de ponche de huella Hikvision" width="783" height="792" loading="lazy"></div>
+            <figcaption>Reloj de huella y PIN. Foto de referencia de Hikvision.</figcaption>
+          </figure>
+        </div>
+        <div class="grid grid--three punch-cards">
+          <article class="punch-card"><span class="icon-tile"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#face"></use></svg></span><h3>Con la cara</h3><p>Se acerca y listo. Sin tocar nada, ideal para fábricas, almacenes y lugares con mucha gente entrando a la vez.</p></article>
+          <article class="punch-card"><span class="icon-tile"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#fingerprint"></use></svg></span><h3>Con la huella</h3><p>Lo de siempre, pero seguro: la huella es de cada quien. Una opción económica para oficinas y tiendas.</p></article>
+          <article class="punch-card"><span class="icon-tile"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#card"></use></svg></span><h3>Con tarjeta o PIN</h3><p>Para quien trabaja con guantes o con las manos sucias, o como respaldo si un día la huella no lee.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" id="descuentos" aria-labelledby="descuentos-title">
+      <div class="wrap">
+        <div class="step step--flip">
+          <div class="step__text">
+            <p class="eyebrow"><span class="step-num" aria-hidden="true">2</span> Segundo: descontar lo que no se trabajó</p>
+            <h2 id="descuentos-title">Llegó tarde, faltó o se fue antes: el sistema lo cuenta por ti.</h2>
+            <p>SmartShift compara cada ponche con el turno del empleado. Lo que no se trabajó aparece en horas y en pesos, por día y por persona, antes de que pagues.</p>
+            <ul class="checks">
+              <li><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#late"></use></svg><span><b>Tardanzas</b>, con los minutos de tolerancia que tú decidas.</span></li>
+              <li><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#alert"></use></svg><span><b>Ausencias</b> y días sin ponchar, marcados de una vez.</span></li>
+              <li><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#clock"></use></svg><span><b>Salidas antes de tiempo</b> y almuerzos más largos de la cuenta.</span></li>
+              <li><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#check"></use></svg><span><b>Lo justificado no se descuenta:</b> vacaciones, licencias y permisos registrados quedan fuera.</span></li>
+            </ul>
+          </div>
+          <figure>
+            <div class="browser browser--light"><div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span class="browser__url">tuempresa.smartshiftapp.net/balance</span></div><img src="assets/app/balances-tabla.webp?v=cd25f6d4" alt="Tabla de balances con la columna de descuento (Dsc) y el monto negativo de un empleado que faltó" width="1222" height="692" loading="lazy"></div>
+            <figcaption>La columna “Dsc” muestra las horas descontadas y el monto en pesos de cada día.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="horas-extras" aria-labelledby="extras-title">
+      <div class="wrap">
+        <div class="step">
+          <div class="step__text">
+            <p class="eyebrow"><span class="step-num" aria-hidden="true">3</span> Tercero: las horas extras bien contadas</p>
+            <h2 id="extras-title">Horas extras, nocturnas y de feriado, según el Código de Trabajo.</h2>
+            <p>Cada día, con el ponche, el turno y el salario del empleado, SmartShift separa las horas y calcula cuánto corresponde. Nada de sumar a mano ni de pagar de más “por si acaso”.</p>
+            <ul class="checks">
+              <li><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#clock"></use></svg><span><b>Horas extras</b> fuera del turno normal.</span></li>
+              <li><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#moon"></use></svg><span><b>Horas nocturnas</b>, con su recargo.</span></li>
+              <li><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#calendar"></use></svg><span><b>Horas dobles</b> en días feriados. Los feriados de República Dominicana ya vienen cargados.</span></li>
+              <li><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#money"></use></svg><span><b>El monto en pesos</b> de cada día, listo para la nómina.</span></li>
+            </ul>
+            <p class="note">Base legal: Código de Trabajo de la República Dominicana (Ley 16-92). Las reglas de tu jornada se revisan contigo en la puesta en marcha.</p>
+          </div>
+          <figure>
+            <div class="browser browser--light"><div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span class="browser__url">tuempresa.smartshiftapp.net/balance</span></div><img src="assets/app/detalle-balance.webp?v=4e198e21" alt="Detalle del balance de un empleado: turno de tarde, entrada, salida, horas diurnas, nocturnas y extras" width="1484" height="812" loading="lazy"></div>
+            <figcaption>Detalle de un día: entrada, salida y horas diurnas, nocturnas y extras del empleado.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark" id="funciones" aria-labelledby="funciones-title">
+      <div class="wrap">
+        <div class="section-heading"><p class="eyebrow">Y después, lo que te hace la vida más fácil</p><h2 id="funciones-title">Todo lo de tu personal,<br>ordenado en un solo lugar.</h2><p>Cuando los ponches y las horas ya están resueltos, SmartShift te ayuda con el resto del día a día.</p></div>
+        <div class="grid grid--three">
+          <article class="feature"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#branches"></use></svg><h3>Varias sucursales</h3><p>Cada local con su reloj y su gente, y tú lo ves todo junto. A cada encargado le das acceso solo a su sucursal.</p></article>
+          <article class="feature"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#calendar"></use></svg><h3>Vacaciones, licencias y permisos</h3><p>Se registran como novedades, con el certificado médico o el documento adjunto, y no se descuentan como falta.</p></article>
+          <article class="feature"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#clock"></use></svg><h3>Turnos a tu medida</h3><p>De mañana, de tarde, rotativos, con almuerzo o sin él. Cambios y coberturas de turno quedan registrados.</p></article>
+          <article class="feature"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#report"></use></svg><h3>Reportes para la nómina</h3><p>Ponches, novedades y balances por empleado o por sucursal, en PDF o Excel, para llevarlos a tu sistema de nómina.</p></article>
+          <article class="feature"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#bell"></use></svg><h3>Avisos al empleado</h3><p>Cuando le cambias el turno o le registras una novedad, el empleado recibe el aviso por correo.</p></article>
+          <article class="feature"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#history"></use></svg><h3>Nada se pierde</h3><p>Cada ponche corregido y cada cambio quedan en el historial, con quién lo hizo y cuándo.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" id="asi-se-ve" aria-labelledby="asi-title">
+      <div class="wrap">
+        <div class="section-heading"><p class="eyebrow">Así se ve SmartShift</p><h2 id="asi-title">Pantallas reales, en español,<br>fáciles de entender.</h2><p>Entras desde el navegador de tu computadora o celular. Los datos que ves son de una empresa de demostración.</p></div>
+        <div class="shots" role="list">
+          <figure class="shot" role="listitem"><div class="browser browser--light"><div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span class="browser__url">Ponches</span></div><img src="assets/app/ponches.webp?v=92303cc8" alt="Lista de ponches por sucursal y empleado, con fecha, hora y reloj que lo registró" loading="lazy" width="1484" height="812"></div><figcaption><b>Ponches</b><span>Cada entrada y salida, con la hora y el reloj que la registró.</span></figcaption></figure>
+          <figure class="shot" role="listitem"><div class="browser browser--light"><div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span class="browser__url">Novedades</span></div><img src="assets/app/novedades.webp?v=81deb4e9" alt="Lista de novedades: vacaciones, licencia médica, licencia personal y día libre con sus fechas" loading="lazy" width="1484" height="812"></div><figcaption><b>Novedades</b><span>Vacaciones, licencias, permisos y días libres con su fecha y su documento.</span></figcaption></figure>
+          <figure class="shot" role="listitem"><div class="browser browser--light"><div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span class="browser__url">Turnos</span></div><img src="assets/app/turnos.webp?v=03a8cc0f" alt="Turnos de mañana y de tarde con horario por día, almuerzo y minutos de tolerancia" loading="lazy" width="1484" height="812"></div><figcaption><b>Turnos</b><span>Horario por día, almuerzo y minutos de tolerancia de entrada y salida.</span></figcaption></figure>
+          <figure class="shot" role="listitem"><div class="browser browser--light"><div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span class="browser__url">Personas</span></div><img src="assets/app/personas.webp?v=eba243bb" alt="Lista de empleados con código, nombre, correo, celular y forma de ponchar" loading="lazy" width="1484" height="812"></div><figcaption><b>Personas</b><span>Tus empleados con su código, su sucursal y cómo ponchan.</span></figcaption></figure>
+          <figure class="shot" role="listitem"><div class="browser browser--light"><div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span class="browser__url">Sucursales</span></div><img src="assets/app/sucursales.webp?v=d26478de" alt="Lista de sucursales con dirección, teléfono y correo" loading="lazy" width="1484" height="812"></div><figcaption><b>Sucursales</b><span>Todas tus sucursales, cada una con su reloj y su personal.</span></figcaption></figure>
+          <figure class="shot" role="listitem"><div class="browser browser--light"><div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span class="browser__url">Dispositivos</span></div><img src="assets/app/dispositivos.webp?v=f3f0d2a8" alt="Lista de relojes de ponche con modelo, sucursal, última conexión y estado" loading="lazy" width="1484" height="812"></div><figcaption><b>Relojes</b><span>Ves cuándo se conectó cada reloj por última vez y si está activo.</span></figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="equipos" aria-labelledby="equipos-title">
+      <div class="wrap">
+        <div class="section-heading"><p class="eyebrow">Los relojes</p><h2 id="equipos-title">Te recomendamos el reloj<br>que le conviene a tu empresa.</h2><p>No todos los locales son iguales. Con polvo, grasa o guantes, la huella no es la mejor opción; con mucha gente a la misma hora, el rostro es más rápido. Nosotros te orientamos.</p></div>
+        <div class="devices">
+          <div class="photo"><img src="assets/hikvision-face-iris.jpg?v=c147b05a" alt="Empleado ponchando frente a un reloj de reconocimiento facial Hikvision instalado en la pared" width="640" height="309" loading="lazy"></div>
+          <div class="device-list">
+            <div class="device-item"><span class="icon-tile"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#face"></use></svg></span><div><h3>Reloj de rostro</h3><p>Reconoce la cara en un segundo. Para fábricas, almacenes y empresas con mucho personal.</p></div></div>
+            <div class="device-item"><span class="icon-tile"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#fingerprint"></use></svg></span><div><h3>Reloj de huella</h3><p>La opción más económica. Para oficinas, tiendas y locales con ambiente limpio.</p></div></div>
+            <div class="device-item"><span class="icon-tile"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#card"></use></svg></span><div><h3>Tarjeta y PIN</h3><p>Como forma principal o como respaldo. La mayoría de los relojes la incluyen.</p></div></div>
+            <div class="device-item"><span class="icon-tile"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#wrench"></use></svg></span><div><h3>Instalación incluida</h3><p>Lo montamos, lo conectamos a tu internet y lo dejamos ponchando. Si ya tienes un reloj Hikvision o Anviz, revisamos si se puede aprovechar.</p></div></div>
+          </div>
+        </div>
+        <div class="brands"><span>Marcas con las que trabajamos:</span><img src="assets/hikvision.png?v=2d2f6c4f" alt="Hikvision" width="960" height="192" loading="lazy"><img src="assets/anviz.png?v=75eb0cd6" alt="Anviz" width="3000" height="900" loading="lazy"></div>
+      </div>
+    </section>
+
+    <section class="section section--paper" id="para-quien" aria-labelledby="sectores-title">
+      <div class="wrap">
+        <div class="section-heading"><p class="eyebrow">Para quién es</p><h2 id="sectores-title">Para cualquier empresa que pague<br>por horas trabajadas.</h2><p>Si tienes empleados con horario y te toca cuadrar tardanzas, faltas y horas extras cada quincena, SmartShift es para ti.</p></div>
+        <div class="grid grid--three">
+          <div class="sector"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#factory"></use></svg> Fábricas y zonas francas</div>
+          <div class="sector"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#truck"></use></svg> Almacenes y distribuidoras</div>
+          <div class="sector"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#store"></use></svg> Tiendas y supermercados</div>
+          <div class="sector"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#chef"></use></svg> Restaurantes y hoteles</div>
+          <div class="sector"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#hospital"></use></svg> Clínicas y centros de salud</div>
+          <div class="sector"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#branches"></use></svg> Empresas con varias sucursales</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="como" aria-labelledby="como-title">
+      <div class="wrap">
+        <div class="section-heading"><p class="eyebrow">Cómo empezar</p><h2 id="como-title">En pocos días,<br>tu gente está ponchando.</h2></div>
+        <div class="grid grid--four steps">
+          <article class="how"><h3>Conversamos</h3><p>Nos cuentas cuántos empleados y sucursales tienes y cómo trabajan. Te recomendamos el reloj y te damos la propuesta.</p></article>
+          <article class="how"><h3>Instalamos el reloj</h3><p>Lo montamos en tu local, lo conectamos a tu internet y registramos la cara, la huella o la tarjeta de cada empleado.</p></article>
+          <article class="how"><h3>Cargamos tu empresa</h3><p>Sucursales, turnos, empleados, salarios y feriados. Si ya los tienes en otro sistema, los traemos de ahí.</p></article>
+          <article class="how"><h3>Empiezan a ponchar</h3><p>Desde el primer día ves las entradas, las tardanzas y las horas extras. Te acompañamos en la primera nómina.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!--
+      PROMOCIÓN: bloque listo para activar cuando haya una oferta real.
+      Para publicarla: 1) quitar el atributo `hidden` de la <section>, 2) cambiar el título, el texto y la vigencia, 3) publicar.
+      No inventar precios ni condiciones: lo que se escriba aquí se muestra tal cual.
+    -->
+    <section class="promo" id="promo" aria-labelledby="promo-title" hidden>
+      <div class="wrap promo__in">
+        <div>
+          <span class="promo__tag">Promoción</span>
+          <h2 id="promo-title">Título de la promoción.</h2>
+          <p>Descripción corta de la oferta: qué incluye y para quién es.</p>
+          <small>Válida hasta el DD de MES de AAAA. Aplican condiciones.</small>
+        </div>
+        <div class="promo__cta"><a class="btn" href="#contacto">Quiero aprovecharla <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#arrow"></use></svg></a></div>
+      </div>
+    </section>
+
+    <section class="section" id="preguntas" aria-labelledby="preguntas-title">
+      <div class="wrap faq">
+        <div class="faq-intro"><p class="eyebrow">Preguntas frecuentes</p><h2 id="preguntas-title">Lo que nos preguntan antes de empezar.</h2><p>Si tu duda no está aquí, escríbenos por WhatsApp y te respondemos.</p><a class="text-link" href="#contacto">Pedir una demo <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#arrow"></use></svg></a></div>
+        <div class="faq-list">
+          <details><summary>¿Qué necesito para empezar?</summary><p>Un reloj de ponche compatible (te lo vendemos e instalamos) e internet en el local. Nosotros cargamos tus empleados, sucursales y turnos, y tú entras al sistema desde cualquier navegador.</p></details>
+          <details><summary>¿Puedo ver quién llegó tarde hoy?</summary><p>Sí. SmartShift compara cada ponche con el turno del empleado y marca las tardanzas, las ausencias y las salidas antes de tiempo, con el descuento calculado en horas y en pesos.</p></details>
+          <details><summary>¿Cómo calcula las horas extras?</summary><p>A partir de los ponches, el turno y el salario de cada empleado. Separa las horas diurnas, nocturnas, extras y dobles (feriados) con base en el Código de Trabajo de la República Dominicana (Ley 16-92). Las reglas de tu jornada se revisan contigo en la puesta en marcha.</p></details>
+          <details><summary>¿Sirve si tengo varias sucursales?</summary><p>Sí. Cada sucursal tiene su reloj y su personal, y tú lo ves todo en un solo lugar. A cada encargado le puedes dar acceso solo a su sucursal.</p></details>
+          <details><summary>¿Tengo que cambiar mi sistema de nómina?</summary><p>No. SmartShift calcula las horas y los montos y te entrega el resultado en reportes para que los lleves a tu nómina. En la implementación acordamos el formato que necesita tu sistema.</p></details>
+          <details><summary>¿Qué pasa con las vacaciones, licencias y permisos?</summary><p>Se registran como novedades, con el documento de respaldo si lo hay, y el sistema no los cuenta como ausencias. También puedes registrar cambios de turno, días libres y feriados.</p></details>
+          <details><summary>¿Mis empleados pueden ponchar con la cara?</summary><p>Sí, con un reloj de reconocimiento facial. También hay relojes de huella, de tarjeta y con PIN. Te recomendamos el más conveniente según tu empresa.</p></details>
+          <details><summary>¿Cuánto cuesta?</summary><p>Depende de la cantidad de empleados, sucursales y relojes. Escríbenos y te preparamos una propuesta con el equipo, la instalación y el servicio.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contacto" aria-labelledby="contacto-title">
+      <div class="wrap contact__in">
+        <div>
+          <p class="eyebrow eyebrow--light">Hablemos de tu empresa</p>
+          <h2 id="contacto-title">Te mostramos SmartShift<br>con tus propios turnos.</h2>
+          <p>Cuéntanos cuántos empleados tienes y cómo trabajan. Te enseñamos cómo quedarían sus ponches, sus descuentos y sus horas extras.</p>
+          <div class="contact-ways">
+            <a class="contact-way" href="https://wa.me/18095959437?text=Hola%2C%20quiero%20una%20demo%20de%20SmartShift" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#whatsapp"></use></svg><div><b>WhatsApp · 809-595-9437</b><span>La forma más rápida de hablar con nosotros.</span></div></a>
+            <a class="contact-way" href="mailto:ventas@smartshiftapp.net?subject=Demo%20de%20SmartShift"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#mail"></use></svg><div><b>ventas@smartshiftapp.net</b><span>Si prefieres escribirnos por correo.</span></div></a>
+          </div>
+        </div>
+        <div class="contact-card"><span class="contact-card__label">PIDE TU DEMO</span><h3>Déjanos tus datos y te contactamos.</h3><p>Sin compromiso. Te llamamos o te escribimos por WhatsApp.</p>
+          <form class="lead-form" id="lead-form" novalidate>
+            <label>Nombre completo<input name="nombre" type="text" autocomplete="name" required></label>
+            <label>Empresa<input name="empresa" type="text" autocomplete="organization" required></label>
+            <div class="lead-form__row">
+              <label>Teléfono o WhatsApp<input name="telefono" type="tel" autocomplete="tel" inputmode="tel" required></label>
+              <label>Correo<input name="correo" type="email" autocomplete="email" required></label>
+            </div>
+            <div class="lead-form__row">
+              <label>¿Cuántos empleados?<select name="empleados"><option value="">Elige una opción</option><option>1 a 10</option><option>11 a 30</option><option>31 a 80</option><option>81 a 200</option><option>Más de 200</option></select></label>
+              <label>¿Cuántas sucursales?<select name="sucursales"><option value="">Elige una opción</option><option>1</option><option>2 a 3</option><option>4 a 10</option><option>Más de 10</option></select></label>
+            </div>
+            <label>Cuéntanos cómo controlan la asistencia hoy <small>(opcional)</small><textarea name="mensaje" rows="3" placeholder="Ej.: cuaderno, reloj viejo que no cuadra, Excel…"></textarea></label>
+            <label class="hp" aria-hidden="true">No llenar<input name="web" type="text" tabindex="-1" autocomplete="off"></label>
+            <button class="btn" type="submit">Solicitar mi demo <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#arrow"></use></svg></button>
+            <p class="lead-form__msg" id="lead-msg" role="status" aria-live="polite"></p>
+            <p class="lead-form__alt">Al enviar se abre WhatsApp con tu solicitud lista para mandar. Si prefieres el correo, <a id="lead-mail" href="mailto:ventas@smartshiftapp.net?subject=Demo%20de%20SmartShift">escríbenos aquí</a>.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer__top">
+      <div class="footer__brand"><a class="brand" href="#top" aria-label="SmartShift, volver al inicio"><img src="assets/icon.png?v=13efcb9e" alt="" width="32" height="32"><span><b>Smart</b>Shift</span></a><p>Control de asistencia y horas extras para las empresas de República Dominicana.</p></div>
+      <a class="btn btn--small" href="#contacto">Quiero una demo</a>
+    </div>
+    <div class="wrap footer__bottom">
+      <p>© <span id="year">2026</span> SmartShift. Todos los derechos reservados.</p>
+      <nav class="footer__legal" aria-label="Información legal"><a href="privacidad.html">Política de privacidad</a><a href="terminos.html">Términos de uso</a></nav>
+      <p class="footer__by">Distribuido por <a href="https://tsi.com.do" target="_blank" rel="noopener">TSI Dominicana</a></p>
+    </div>
+  </footer>
+  <script>
+    // La navegación queda visible si JavaScript no está disponible.
+    const menuButton = document.querySelector('.menu-toggle');
+    const menu = document.getElementById('menu');
+    function closeMenu(returnFocus = false) {
+      menuButton.setAttribute('aria-expanded', 'false');
+      menu.classList.remove('is-open');
+      if (returnFocus) menuButton.focus();
+    }
+    menuButton.hidden = false;
+    document.querySelector('.nav').classList.add('has-menu');
+    menuButton.addEventListener('click', () => {
+      const open = menuButton.getAttribute('aria-expanded') !== 'true';
+      menuButton.setAttribute('aria-expanded', String(open));
+      menu.classList.toggle('is-open', open);
+    });
+    menu.addEventListener('click', (e) => { if (e.target.closest('a')) closeMenu(); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && menu.classList.contains('is-open')) closeMenu(true); });
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <script>
+  (function(){
+    // Solicitud de demo: abre WhatsApp con el mensaje preparado. Esta página no guarda datos.
+    // Cuando exista la captura de leads del CRM, poner FORM_URL y SITE_KEY (ver smartpos-web) y el envío irá al CRM.
+    var FORM_URL='';
+    var WA='18095959437';
+    var f=document.getElementById('lead-form'), msg=document.getElementById('lead-msg'), mail=document.getElementById('lead-mail');
+    if(!f) return;
+    function say(t,ok){ msg.textContent=t; msg.classList.toggle('ok',!!ok); }
+    function val(n){ return (f.elements[n].value||'').trim(); }
+    function build(){
+      var lines=['Hola, quiero una demo de SmartShift.','Nombre: '+val('nombre'),'Empresa: '+val('empresa'),'Teléfono: '+val('telefono'),'Correo: '+val('correo')];
+      if(val('empleados')) lines.push('Empleados: '+val('empleados'));
+      if(val('sucursales')) lines.push('Sucursales: '+val('sucursales'));
+      if(val('mensaje')) lines.push('Hoy controlamos la asistencia así: '+val('mensaje'));
+      return lines.join('\n');
+    }
+    f.addEventListener('input',function(){ if(val('nombre')) mail.href='mailto:ventas@smartshiftapp.net?subject='+encodeURIComponent('Demo de SmartShift')+'&body='+encodeURIComponent(build()); });
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      if(val('web')) return;
+      if(!val('nombre')||!val('empresa')||!val('telefono')||!val('correo')) return say('Completa tu nombre, empresa, teléfono y correo.');
+      if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val('correo'))) return say('Revisa el correo: parece incompleto.');
+      if(val('telefono').replace(/\D/g,'').length<7) return say('Revisa el teléfono: faltan dígitos.');
+      var text=build();
+      if(FORM_URL){ return; }
+      var url='https://wa.me/'+WA+'?text='+encodeURIComponent(text);
+      var w=window.open(url,'_blank','noopener');
+      if(window.track) track('generate_lead',{form_name:'demo',method:'whatsapp'});
+      say(w?'Se abrió WhatsApp con tu solicitud. Revísala y envíala.':'No se pudo abrir WhatsApp. Usa el enlace de correo de abajo.',!!w);
+      if(!w) mail.href='mailto:ventas@smartshiftapp.net?subject='+encodeURIComponent('Demo de SmartShift')+'&body='+encodeURIComponent(text);
+    });
+    f.addEventListener('focusin',function(){ if(window.track) track('form_start',{form_name:'demo'}); },{once:true});
+  })();
+  (function(){
+    if(!window.track) return;
+    document.addEventListener('click',function(e){
+      var a=e.target.closest('a'); if(!a) return;
+      var href=a.getAttribute('href')||'', txt=(a.textContent||'').trim().slice(0,60);
+      var sec=a.closest('section,header,footer'); var where=sec?(sec.id||sec.className.split(' ')[0]):'page';
+      if(href.indexOf('wa.me')>-1) return track('click_whatsapp',{link_location:where});
+      if(href.indexOf('mailto:')===0) return track('click_email',{link_location:where});
+      if(href==='#contacto') return track('cta_demo_click',{link_text:txt,link_location:where});
+      if(href==='privacidad.html'||href==='terminos.html') return track('legal_click',{link_text:txt});
+      if(a.closest('#menu')) return track('nav_click',{link_text:txt});
+      if(href.indexOf('tsi.com.do')>-1) return track('click_tsi',{link_location:where});
+    });
+    document.querySelectorAll('.faq-list details').forEach(function(d){ d.addEventListener('toggle',function(){ if(d.open) track('faq_open',{question:(d.querySelector('summary')||{}).textContent}); }); });
+    if('IntersectionObserver' in window){ var seen={}; var io=new IntersectionObserver(function(es){ es.forEach(function(en){ if(en.isIntersecting&&!seen[en.target.id]){seen[en.target.id]=1;track('view_section',{section_id:en.target.id});} }); },{threshold:.4}); document.querySelectorAll('main section[id]').forEach(function(s){io.observe(s)}); }
+  })();
+  </script>
+</body>
+</html>
