@@ -38,8 +38,8 @@
 (function(){
   window.dataLayer=window.dataLayer||[];
   window.gtag=function(){dataLayer.push(arguments)};
-  // Analytics solo cuenta visitas del sitio publicado (no pruebas locales). GA_ID se pone cuando exista la propiedad.
-  var GA_ID='';
+  // Analytics (GA4, propiedad smartshiftapp.net) solo cuenta visitas del sitio publicado, no pruebas locales ni ?noanim.
+  var GA_ID='G-SP5HBVXVNZ';
   var live=/(^|\.)smartshiftapp\.net$/.test(location.hostname) && location.search.indexOf('noanim')<0 && GA_ID;
   window.track=function(n,p){ if(live) gtag('event',n,p||{}); };
   if(!live) return;
@@ -362,7 +362,7 @@
             <label class="hp" aria-hidden="true">No llenar<input name="web" type="text" tabindex="-1" autocomplete="off"></label>
             <button class="btn" type="submit">Solicitar mi demo <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg?v=94b2e30a#arrow"></use></svg></button>
             <p class="lead-form__msg" id="lead-msg" role="status" aria-live="polite"></p>
-            <p class="lead-form__alt">Al enviar se abre WhatsApp con tu solicitud lista para mandar. Si prefieres el correo, <a id="lead-mail" href="mailto:ventas@smartshiftapp.net?subject=Demo%20de%20SmartShift">escríbenos aquí</a>.</p>
+            <p class="lead-form__alt">Tu solicitud llega directo a nuestro equipo comercial. Si prefieres, <a id="lead-wa" href="https://wa.me/18095959437?text=Hola%2C%20quiero%20una%20demo%20de%20SmartShift" target="_blank" rel="noopener">escríbenos por WhatsApp</a> o <a id="lead-mail" href="mailto:ventas@smartshiftapp.net?subject=Demo%20de%20SmartShift">por correo</a>. Protegido por reCAPTCHA: se aplican la <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">privacidad</a> y los <a href="https://policies.google.com/terms" target="_blank" rel="noopener">términos</a> de Google.</p>
           </form>
         </div>
       </div>
@@ -401,12 +401,20 @@
   </script>
   <script>
   (function(){
-    // Solicitud de demo: abre WhatsApp con el mensaje preparado. Esta página no guarda datos.
-    // Cuando exista la captura de leads del CRM, poner FORM_URL y SITE_KEY (ver smartpos-web) y el envío irá al CRM.
-    var FORM_URL='';
+    // Solicitud de demo: crea un lead en el CRM de TSI (EspoCRM, Lead Capture "Web SmartShift") con reCAPTCHA v3.
+    // Si el envío falla, el visitante puede mandar la misma solicitud por WhatsApp o correo.
+    var FORM_URL='https://crm.tsi.com.do/api/v1/LeadCapture/form/6b0f7307d58dd6cdd';
+    var SITE_KEY='6Le7WDUuAAAAAM76sCCCA_MEmdJNTtykg3CLbK6u'; // clave pública de reCAPTCHA v3 (dominios: smartshiftapp.net, www.smartshiftapp.net)
     var WA='18095959437';
-    var f=document.getElementById('lead-form'), msg=document.getElementById('lead-msg'), mail=document.getElementById('lead-mail');
+    var f=document.getElementById('lead-form'), msg=document.getElementById('lead-msg'), mail=document.getElementById('lead-mail'), wa=document.getElementById('lead-wa');
     if(!f) return;
+    var btn=f.querySelector('button[type=submit]'), captchaP;
+    function loadCaptcha(){ return captchaP||(captchaP=new Promise(function(ok,fail){var s=document.createElement('script');s.src='https://www.google.com/recaptcha/api.js?render='+encodeURIComponent(SITE_KEY);s.onload=function(){grecaptcha.ready(ok)};s.onerror=function(){captchaP=null;fail(new Error('captcha'))};document.head.appendChild(s);})); }
+    function send(body){
+      return loadCaptcha().then(function(){return grecaptcha.execute(SITE_KEY,{action:'leadCaptureSubmit'})}).then(function(t){
+        return fetch(FORM_URL,{method:'POST',headers:{'Content-Type':'application/json','X-Captcha-Token':t},body:JSON.stringify(body)});
+      });
+    }
     function say(t,ok){ msg.textContent=t; msg.classList.toggle('ok',!!ok); }
     function val(n){ return (f.elements[n].value||'').trim(); }
     function build(){
@@ -416,22 +424,24 @@
       if(val('mensaje')) lines.push('Hoy controlamos la asistencia así: '+val('mensaje'));
       return lines.join('\n');
     }
-    f.addEventListener('input',function(){ if(val('nombre')) mail.href='mailto:ventas@smartshiftapp.net?subject='+encodeURIComponent('Demo de SmartShift')+'&body='+encodeURIComponent(build()); });
+    function alt(){ var t=build(); mail.href='mailto:ventas@smartshiftapp.net?subject='+encodeURIComponent('Demo de SmartShift')+'&body='+encodeURIComponent(t); wa.href='https://wa.me/'+WA+'?text='+encodeURIComponent(t); }
+    f.addEventListener('focusin',function(){ loadCaptcha().catch(function(){}); if(window.track) track('form_start',{form_name:'demo'}); },{once:true});
+    f.addEventListener('input',function(){ if(val('nombre')) alt(); });
     f.addEventListener('submit',function(e){
       e.preventDefault();
       if(val('web')) return;
       if(!val('nombre')||!val('empresa')||!val('telefono')||!val('correo')) return say('Completa tu nombre, empresa, teléfono y correo.');
       if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val('correo'))) return say('Revisa el correo: parece incompleto.');
       if(val('telefono').replace(/\D/g,'').length<7) return say('Revisa el teléfono: faltan dígitos.');
-      var text=build();
-      if(FORM_URL){ return; }
-      var url='https://wa.me/'+WA+'?text='+encodeURIComponent(text);
-      var w=window.open(url,'_blank','noopener');
-      if(window.track) track('generate_lead',{form_name:'demo',method:'whatsapp'});
-      say(w?'Se abrió WhatsApp con tu solicitud. Revísala y envíala.':'No se pudo abrir WhatsApp. Usa el enlace de correo de abajo.',!!w);
-      if(!w) mail.href='mailto:ventas@smartshiftapp.net?subject='+encodeURIComponent('Demo de SmartShift')+'&body='+encodeURIComponent(text);
+      var p=val('nombre').split(/\s+/), first=p.length>1?p.shift():'', last=p.join(' ')||val('nombre');
+      var det=[]; if(val('empleados')) det.push('Empleados: '+val('empleados')); if(val('sucursales')) det.push('Sucursales: '+val('sucursales')); if(val('mensaje')) det.push('Hoy controlan la asistencia así: '+val('mensaje'));
+      var body={firstName:first,lastName:last,accountName:val('empresa'),phoneNumber:val('telefono'),emailAddress:val('correo'),description:'Solicitud de demo desde la web de SmartShift.'+(det.length?'\n'+det.join('\n'):'')};
+      alt(); btn.disabled=true; say('Enviando…',true);
+      send(body)
+        .then(function(r){ if(!r.ok) throw new Error(r.status); f.reset(); if(window.track) track('generate_lead',{form_name:'demo',currency:'DOP'}); say('¡Gracias! Recibimos tu solicitud y te contactaremos pronto.',true); })
+        .catch(function(){ if(window.track) track('form_error',{form_name:'demo'}); say('No pudimos enviar tu solicitud. Inténtalo de nuevo en un momento o mándala por WhatsApp con el enlace de abajo: ya lleva tus datos.'); })
+        .then(function(){ btn.disabled=false; });
     });
-    f.addEventListener('focusin',function(){ if(window.track) track('form_start',{form_name:'demo'}); },{once:true});
   })();
   (function(){
     if(!window.track) return;
